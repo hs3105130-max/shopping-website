@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Collection | Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            padding: 180px 0 80px;
+            background: var(--premium-gradient);
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=1920') center/cover;
+            opacity: 0.2;
+            z-index: 0;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header-content h1 {
+            font-size: 56px;
+            margin-bottom: 15px;
+            background: var(--silver-gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="brand-logo">SHOPPING STORE</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active">Shop Collection</a></li>
+                    <li><a href="index.html#categories">Categories</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-regular fa-heart"></i>
+                    <div class="cart-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge" id="cart-count">0</span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="header-content container">
+                <h1>The Neural Collection</h1>
+                <p>Autonomous style designed by synthetic intelligence for the modern visionary.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="filter-section reveal">
+                    <div class="filter-btns">
+                        <button class="filter-btn active" data-filter="all">All Items</button>
+                        <button class="filter-btn" data-filter="clothes">Clothing</button>
+                        <button class="filter-btn" data-filter="shoes">Footwear</button>
+                        <button class="filter-btn" data-filter="watches">Watches</button>
+                        <button class="filter-btn" data-filter="accessories">Accessories</button>
+                    </div>
+                    <div class="sort-select">
+                        <select>
+                            <option>Sort by: Featured</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest Arrivals</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" id="product-container">
+                    <!-- Product 1 -->
+                    <div class="product-card reveal" data-category="clothes">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800"
+                                alt="Synthetic Silk">
+                            <div class="product-badges"><span class="badge new">AI Design</span></div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Clothing</p>
+                            <h3 class="product-name">Cyber Silk Genesis</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$850.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card reveal" data-category="watches">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e21314?auto=format&fit=crop&q=80&w=800"
+                                alt="Neural Watch">
+                            <div class="product-badges"><span class="badge sale">Sync</span></div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Watches</p>
+                            <h3 class="product-name">Neural Chrono Pro</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$1,499.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card reveal" data-category="shoes">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&q=80&w=800"
+                                alt="Sneakers">
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Footwear</p>
+                            <h3 class="product-name">Crimson Apex Sneakers</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$245.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card reveal" data-category="clothes">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&q=80&w=800"
+                                alt="Jacket">
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Clothing</p>
+                            <h3 class="product-name">Vintage Leather Jacket</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$499.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card reveal" data-category="accessories">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509100104048-6373f6585928?auto=format&fit=crop&q=80&w=800"
+                                alt="Bracelet">
+                            <div class="product-badges"><span class="badge new">New</span></div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Accessories</p>
+                            <h3 class="product-name">Aurelian Gold Bracelet</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$320.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-card reveal" data-category="shoes">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1449505278894-297fdb3edbc1?auto=format&fit=crop&q=80&w=800"
+                                alt="Loafers">
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Footwear</p>
+                            <h3 class="product-name">Artisan Suede Loafers</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$185.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 7 -->
+                    <div class="product-card reveal" data-category="clothes">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=800"
+                                alt="Yellow Dress">
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Clothing</p>
+                            <h3 class="product-name">Ethereal Sun Dress</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$210.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 8 -->
+                    <div class="product-card reveal" data-category="accessories">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&q=80&w=800"
+                                alt="Glasses">
+                            <div class="product-badges"><span class="badge sale">Hot</span></div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Accessories</p>
+                            <h3 class="product-name">Aviator Prime Shades</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$155.00</span>
+                                <span class="product-price old">$200.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 1;">
+                    <h1 class="brand-logo" style="color: white; margin-bottom: 25px; font-size: 24px;">SHOPPING STORE
+                    </h1>
+                    <p style="color: #94a3b8; line-height: 1.8;">Elevating your lifestyle with uncompromising quality
+                        and distinctive aesthetics.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <!-- ... other columns ... -->
+                <div class="footer-col">
+                    <h4>Assistance</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="grid-column: span 2;">
+                    <h4>Newsletter</h4>
+                    <p style="color: #94a3b8; margin-bottom: 20px;">Stay updated with our latest collections.</p>
+                    <div class="newsletter-form" style="max-width: 100%;">
+                        <input type="email" placeholder="Email Address">
+                        <button class="btn">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shopping Store. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Shop filter logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const products = document.querySelectorAll('.product-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(el => el.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                products.forEach(product => {
+                    if (filter === 'all' || product.getAttribute('data-category') === filter) {
+                        product.style.display = 'block';
+                        setTimeout(() => product.classList.add('active'), 10);
+                    } else {
+                        product.style.display = 'none';
+                        product.classList.remove('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

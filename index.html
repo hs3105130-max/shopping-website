@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shopping Store - Your one-stop shop for premium fashion, shoes, watches, and accessories.">
+    <title>Shopping Store | Premium Fashion & Lifestyle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="brand-logo">SHOPPING STORE</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop Collection</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-regular fa-heart"></i>
+                    <div class="cart-icon">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-badge" id="cart-count">0</span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1>Redefine Your Reality</h1>
+                <p>Immerse yourself in a curated collection of ultra-premium fashion, avant-garde footwear, and luxury
+                    timepieces designed for the modern visionary.</p>
+                <div class="hero-btns">
+                    <a href="shop.html" class="btn">Explore Collection <i class="fa-solid fa-arrow-right"
+                            style="margin-left: 10px;"></i></a>
+                    <a href="#featured" class="btn btn-outline">Trending Now</a>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div
+                style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); animation: bounce 2s infinite;">
+                <a href="#categories" style="color: white; font-size: 24px; opacity: 0.7;"><i
+                        class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="section-padding">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Curated Collections</h2>
+                    <p>Discover our meticulously organized categories featuring the pinnacle of design and
+                        craftsmanship.</p>
+                    <div class="line"></div>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card reveal" style="transition-delay: 0.1s;">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=800"
+                            alt="AI Haute Couture">
+                        <div class="category-overlay">
+                            <h3>Quantum Couture</h3>
+                            <a href="shop.html?cat=clothes" class="btn-outline"
+                                style="color: white; border-color: white;">Explore AI Fashion</a>
+                        </div>
+                    </div>
+                    <div class="category-card reveal" style="transition-delay: 0.2s;">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&q=80&w=800"
+                            alt="Neural Sneakers">
+                        <div class="category-overlay">
+                            <h3>Neural Footwear</h3>
+                            <a href="shop.html?cat=shoes" class="btn-outline"
+                                style="color: white; border-color: white;">Shop Evolution</a>
+                        </div>
+                    </div>
+                    <div class="category-card reveal" style="transition-delay: 0.3s;">
+                        <img src="https://images.unsplash.com/photo-1523275336484-5a44d721360c?auto=format&fit=crop&q=80&w=800"
+                            alt="Cyber Watches">
+                        <div class="category-overlay">
+                            <h3>Chronos AI</h3>
+                            <a href="shop.html?cat=watches" class="btn-outline"
+                                style="color: white; border-color: white;">View Timepieces</a>
+                        </div>
+                    </div>
+                    <div class="category-card reveal" style="transition-delay: 0.4s;">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=800"
+                            alt="Synthetic Accessories">
+                        <div class="category-overlay">
+                            <h3>Synthetic Luxe</h3>
+                            <a href="shop.html?cat=accessories" class="btn-outline"
+                                style="color: white; border-color: white;">Shop Accessories</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="featured" class="section-padding"
+            style="background-color: #050505; border-top: 1px solid rgba(255,255,255,0.05);">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Exquisite Arrivals</h2>
+                    <p>The most sought-after pieces of the season, carefully selected for unparalleled elegance.</p>
+                    <div class="line"></div>
+                </div>
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card reveal" style="transition-delay: 0.1s;">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800"
+                                alt="AI Genesis Gown">
+                            <div class="product-badges">
+                                <span class="badge new">AI Generated</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"
+                                    style="margin-right: 8px;"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Quantum Collection</p>
+                            <h3 class="product-name">Genesis Silk Gown 1.0</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$1,250.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card reveal" style="transition-delay: 0.2s;">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1524592094714-0f0654e21314?auto=format&fit=crop&q=80&w=800"
+                                alt="Cyber Chronograph">
+                            <div class="product-badges">
+                                <span class="badge sale">AI Optimized</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"
+                                    style="margin-right: 8px;"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Neural Timepieces</p>
+                            <h3 class="product-name">Obsidian AI Chrono v.4</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$2,499.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card reveal" style="transition-delay: 0.3s;">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&q=80&w=800"
+                                alt="AI Apex Sneakers">
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"
+                                    style="margin-right: 8px;"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Neural Footwear</p>
+                            <h3 class="product-name">Apex Evolution X</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$345.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card reveal" style="transition-delay: 0.4s;">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&q=80&w=800"
+                                alt="Leather Jacket">
+                            <div class="product-badges">
+                                <span class="badge new">Limited Edition</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+                                <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+                            </div>
+                            <button class="add-to-cart"><i class="fa-solid fa-bag-shopping"
+                                    style="margin-right: 8px;"></i> Add to Cart</button>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-cat">Outerwear</p>
+                            <h3 class="product-name">Vintage Maverick Leather Jacket</h3>
+                            <div class="product-price-container">
+                                <span class="product-price">$499.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 60px;" class="reveal">
+                    <a href="shop.html" class="btn">View Entire Collection <i class="fa-solid fa-arrow-right"
+                            style="margin-left: 10px;"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="section-padding newsletter reveal">
+            <div class="container">
+                <div class="section-title">
+                    <h2 style="color: white; font-size: 64px; text-transform: uppercase; letter-spacing: 10px;">Join The
+                        Matrix</h2>
+                    <p style="color: #94a3b8; font-size: 18px; letter-spacing: 2px;">Register your neural signature for
+                        exclusive autonomous overrides.</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="NEURAL_EMAIL_ID">
+                    <button class="btn">Connect</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" style="grid-column: span 1;">
+                    <h1 class="brand-logo" style="color: white; margin-bottom: 25px; font-size: 24px;">SHOPPING STORE
+                    </h1>
+                    <p style="color: #94a3b8; line-height: 1.8;">Elevating your lifestyle with uncompromising quality,
+                        distinctive aesthetics, and a commitment to sartorial excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Discover</h4>
+                    <ul>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Best Sellers</a></li>
+                        <li><a href="#">Lookbook</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Assistance</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Secure Checkout</h4>
+                    <p style="color: #94a3b8; margin-bottom: 15px;">We guarantee 100% secure transactions.</p>
+                    <div style="display: flex; gap: 10px; font-size: 30px; color: white;">
+                        <i class="fa-brands fa-cc-visa"></i>
+                        <i class="fa-brands fa-cc-mastercard"></i>
+                        <i class="fa-brands fa-cc-paypal"></i>
+                        <i class="fa-brands fa-cc-amex"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shopping Store Premium Collection. All Rights Reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="#" style="color: #94a3b8;">Privacy Policy</a>
+                    <a href="#" style="color: #94a3b8;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
